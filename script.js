@@ -285,7 +285,7 @@ const CHAPTER_PHOTOS = [
   PHOTO('photo-1569442130407-8d2d49e741db'), // top: oranges
   PHOTO('photo-1781707538246-61b5e9e18642'), // heart: jasmine
   PHOTO('photo-1702001145743-094b0b7ead51'), // base: sandalwood
-  PHOTO('photo-1610113909607-2110f8401d92'), // dry-down: bottle on fabric
+  PHOTO('photo-1760920250029-36af9369a0bb'), // dry-down: bottle on white fur
 ];
 // per story stop: hero, top, heart, base, dry-down (sRGB)
 const GROUND = [
