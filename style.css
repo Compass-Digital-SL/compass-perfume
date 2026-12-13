@@ -48,8 +48,8 @@ p { margin: 0; text-wrap: pretty; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
 [id] { scroll-margin-top: 80px; }
 .wrap { width: var(--wrap); margin-inline: auto; }
-.skip { position: absolute; left: 12px; top: -60px; z-index: 50; background: var(--ink); color: var(--on-ink); padding: 10px 16px; border-radius: var(--r-ctl); }
-.skip:focus { top: 12px; }
+.skip-link { position: absolute; left: 12px; top: -60px; z-index: 50; background: var(--ink); color: var(--on-ink); padding: 10px 16px; border-radius: var(--r-ctl); }
+.skip-link:focus { top: 12px; }
 
 /* Buttons */
 .btn {
@@ -195,7 +195,7 @@ html:not(.has-3d) .note-ch .flacon-still { max-width: 420px; justify-self: cente
 .find { padding: 14vh 0 16vh; }
 .quiz { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 70px); margin-top: 44px; align-items: start; }
 .deck-area { display: grid; justify-items: center; gap: 18px; position: sticky; top: 90px; }
-.deck { position: relative; container-type: inline-size; width: min(100%, 340px); aspect-ratio: 3 / 4; outline-offset: 8px; border-radius: 24px; }
+.deck { position: relative; container-type: inline-size; margin-bottom: 40px; width: min(100%, 340px); aspect-ratio: 3 / 4; outline-offset: 8px; border-radius: 24px; }
 .note-card {
   position: absolute; inset: 0; border-radius: 24px; padding: 28px; background: var(--ink); color: var(--on-ink);
   display: flex; flex-direction: column; justify-content: flex-end; gap: 12px; overflow: hidden; touch-action: pan-y;
