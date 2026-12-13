@@ -66,7 +66,7 @@ p { margin: 0; text-wrap: pretty; }
 /* Corner marks (no bar) */
 .corner-marks { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; justify-content: space-between; align-items: flex-start; padding: calc(14px + env(safe-area-inset-top, 0px)) clamp(16px, 3vw, 28px) 0; pointer-events: none; }
 .corner-marks a { pointer-events: auto; }
-.wordmark { font: 800 1.05rem/1 var(--display); letter-spacing: 0.06em; text-decoration: none; padding: 12px 0; }
+.wordmark { font: 800 1.05rem/1 var(--display); letter-spacing: 0.06em; text-decoration: none; padding: 13px 16px; border-radius: 999px; background: rgba(255, 227, 238, 0.82); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: var(--ink); }
 .pill-cta { font: 500 0.95rem/1 var(--body); text-decoration: none; background: var(--ink); color: var(--on-ink); padding: 14px 18px; border-radius: 999px; }
 .pill-cta:hover { background: var(--ink-2); }
 
