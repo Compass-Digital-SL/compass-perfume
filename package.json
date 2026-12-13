@@ -1,0 +1,9 @@
+{
+  "name": "compass-perfume",
+  "private": true,
+  "description": "AFTERNOTE, a fictional perfume house. Compass Digital showcase landing page (static, no build step).",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

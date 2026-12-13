@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AFTERNOTE: evening perfume in Colombo, a Compass Digital concept</title>
+<meta name="description" content="AFTERNOTE is a fictional Colombo perfume house, a Compass Digital portfolio concept: walk one evening down the scent pyramid, then like or skip notes to request samples.">
+<link rel="canonical" href="https://compass-perfume.vercel.app/">
+<meta name="theme-color" content="#FF5A74">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://compass-perfume.vercel.app/">
+<meta property="og:title" content="AFTERNOTE: evening perfume, blended in Colombo (concept)">
+<meta property="og:description" content="One evening remembered by its scent, from bergamot at 7:40 pm to the dry-down on your scarf next morning. A Compass Digital portfolio concept.">
+<meta property="og:image" content="https://compass-perfume.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "AFTERNOTE",
+      "url": "https://compass-perfume.vercel.app/",
+      "description": "Showcase landing page for a fictional perfume house, built by Compass Digital."
+    },
+    {
+      "@type": "Organization",
+      "name": "AFTERNOTE",
+      "url": "https://compass-perfume.vercel.app/",
+      "description": "AFTERNOTE is a fictional Colombo perfume house and blending bar, a Compass Digital portfolio concept. It is not a real business and sells nothing."
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="corner-marks">
+  <a class="wordmark" href="#hero" translate="no" aria-label="AFTERNOTE, back to top">AFTERNOTE</a>
+  <a class="pill-cta" href="#find">Find your scent</a>
+</header>
+
+<nav class="pyramid" aria-label="Scent pyramid">
+  <button class="pyr-toggle" type="button" aria-expanded="false" aria-controls="pyr-map">
+    <span class="pyr-mini" aria-hidden="true">
+      <span class="band b1"></span><span class="band b2"></span><span class="band b3"></span><span class="band b4"></span>
+    </span>
+    <span class="pyr-text">
+      <span class="pyr-label">Pyramid</span>
+      <span class="wear" aria-live="off">Worn <span class="wear-time" data-wear>0h 00m</span></span>
+    </span>
+  </button>
+  <div class="pyr-map" id="pyr-map" hidden>
+    <p class="pyr-map-title" id="pyr-map-title">Jump to a note</p>
+    <ol class="pyr-bands" aria-labelledby="pyr-map-title">
+      <li><a class="pb pb1" href="#top-notes" data-band="1"><span>Top</span><small>7:40 pm</small></a></li>
+      <li><a class="pb pb2" href="#heart-notes" data-band="2"><span>Heart</span><small>9:15 pm</small></a></li>
+      <li><a class="pb pb3" href="#base-notes" data-band="3"><span>Base</span><small>11:50 pm</small></a></li>
+      <li><a class="pb pb4" href="#dry-down" data-band="4"><span>Dry-down</span><small>8:10 am</small></a></li>
+    </ol>
+    <ul class="plinth">
+      <li><a href="#collection" data-band="5">Collection</a></li>
+      <li><a href="#studio" data-band="6">Studio</a></li>
+      <li><a href="#find" data-band="7">Find your scent</a></li>
+      <li><a href="#visit" data-band="8">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+<button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause scent</button>
+
+<main id="main">
+  <section id="hero" class="chapter hero" data-ch="0" aria-labelledby="h-hero">
+    <div class="hero-type" aria-hidden="true" translate="no">AFTER<br>NOTE</div>
+    <div class="hero-copy">
+      <h1 id="h-hero">Evening perfume, blended in Colombo</h1>
+      <p class="lead"><span translate="no">AFTERNOTE</span> makes scents for a night you want to keep. Scroll down the pyramid from the first spray to the next morning, then like or skip ten notes to build a sample request.</p>
+      <div class="hero-actions">
+        <a class="btn btn-ink" href="#find">Find your scent</a>
+        <a class="btn btn-line" href="#top-notes">Walk the evening</a>
+      </div>
+      <p class="concept-note">A Compass Digital portfolio concept. <span translate="no">AFTERNOTE</span> is not a real shop.</p>
+    </div>
+    <figure class="flacon-still hero-still">
+      <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=1600&amp;h=2000&amp;q=70&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 900px) 36vw, 80vw" width="800" height="1000" alt="A clear glass perfume bottle in sunlight, throwing coloured reflections" fetchpriority="high">
+    </figure>
+  </section>
+
+  <div id="story">
+    <section id="top-notes" class="chapter note-ch" data-ch="1" aria-labelledby="h-top">
+      <div class="ch-card">
+        <h2 id="h-top"><span class="clock">7:40 pm</span> Bergamot and the first glass</h2>
+        <p>The first thing anyone notices is the brightest part: citrus peel and a crack of pink pepper. Top notes are small, light molecules, so they lift off your skin first and mostly fade within the first half hour.</p>
+        <p class="tier-notes"><span class="tier">Top notes</span> bergamot, neroli, pink pepper</p>
+      </div>
+      <figure class="flacon-still">
+        <img src="https://images.unsplash.com/photo-1569442130407-8d2d49e741db?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1569442130407-8d2d49e741db?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1569442130407-8d2d49e741db?w=1600&amp;h=2000&amp;q=70&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 900px) 36vw, 80vw" width="800" height="1000" alt="Sliced oranges, cut open to show the bright citrus inside" loading="lazy">
+      </figure>
+    </section>
+
+    <section id="heart-notes" class="chapter note-ch" data-ch="2" aria-labelledby="h-heart">
+      <div class="ch-card">
+        <h2 id="h-heart"><span class="clock">9:15 pm</span> Jasmine, somewhere near the dance floor</h2>
+        <p>Once the citrus settles, the heart opens: jasmine, rose and a cool thread of iris. This is the part people remember you by, and it carries the scent for the next few hours.</p>
+        <p class="tier-notes"><span class="tier">Heart notes</span> jasmine, rose, iris</p>
+      </div>
+      <figure class="flacon-still">
+        <img src="https://images.unsplash.com/photo-1781707538246-61b5e9e18642?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1781707538246-61b5e9e18642?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1781707538246-61b5e9e18642?w=1600&amp;h=2000&amp;q=70&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 900px) 36vw, 80vw" width="800" height="1000" alt="White jasmine flowers blooming in sunlight" loading="lazy">
+      </figure>
+    </section>
+
+    <section id="base-notes" class="chapter note-ch" data-ch="3" aria-labelledby="h-base">
+      <div class="ch-card">
+        <h2 id="h-base"><span class="clock">11:50 pm</span> Sandalwood on the ride home</h2>
+        <p>The heavy notes were there from the first spray, waiting under the rest. Sandalwood, vanilla and vetiver are large, slow molecules, and they hold the scent to your skin long after the music stops.</p>
+        <p class="tier-notes"><span class="tier">Base notes</span> sandalwood, vanilla, vetiver</p>
+      </div>
+      <figure class="flacon-still">
+        <img src="https://images.unsplash.com/photo-1702001145743-094b0b7ead51?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1702001145743-094b0b7ead51?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1702001145743-094b0b7ead51?w=1600&amp;h=2000&amp;q=70&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 900px) 36vw, 80vw" width="800" height="1000" alt="A cut cross-section of sandalwood showing its growth rings" loading="lazy">
+      </figure>
+    </section>
+
+    <section id="dry-down" class="chapter note-ch" data-ch="4" aria-labelledby="h-dry">
+      <div class="ch-card">
+        <h2 id="h-dry"><span class="clock">8:10 am</span> Still on your scarf</h2>
+        <p>The dry-down is what is left the next morning: soft wood, skin musk and a trace of jasmine in the fabric. It is why every <span translate="no">AFTERNOTE</span> scent is built from the bottom of the pyramid up.</p>
+        <p class="tier-notes"><span class="tier">Dry-down</span> musk, sandalwood, a little jasmine</p>
+      </div>
+      <figure class="flacon-still">
+        <img src="https://images.unsplash.com/photo-1610113909607-2110f8401d92?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1610113909607-2110f8401d92?w=800&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1610113909607-2110f8401d92?w=1600&amp;h=2000&amp;q=70&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 900px) 36vw, 80vw" width="800" height="1000" alt="A clear glass perfume bottle resting on soft white fabric" loading="lazy">
+      </figure>
+    </section>
+  </div>
+
+  <section id="collection" class="collection" aria-labelledby="h-collection">
+    <div class="wrap">
+      <h2 id="h-collection">Five scents, one for each kind of evening</h2>
+      <p class="lead">Each one is fanned out here like testing strips at the counter. Add the ones you want to try and they go into your sample request.</p>
+      <p class="sample-note" data-sample>Concept collection: names and notes are illustrative sample data, not products for sale. Photos are stock images, not <span translate="no">AFTERNOTE</span> bottles.</p>
+    </div>
+    <div class="fan" data-sample>
+      <article class="strip" data-scent="first-glass" data-notes="bergamot pink-pepper vetiver">
+        <img src="https://images.unsplash.com/photo-1643625720564-bc9ce18936b1?w=600&amp;h=800&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="800" alt="A perfume bottle on a table in a perfumer's studio" loading="lazy">
+        <div class="strip-body">
+          <h3>First Glass</h3>
+          <p>Bergamot, pink pepper, vetiver. Bright and dry, for the start of the night.</p>
+          <button class="add" type="button" aria-pressed="false" data-name="First Glass">Add to my samples</button>
+        </div>
+      </article>
+      <article class="strip" data-scent="slow-dance" data-notes="jasmine neroli musk">
+        <img src="https://images.unsplash.com/photo-1615108395437-df128ad79e80?w=600&amp;h=800&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="800" alt="A clear glass perfume bottle laid among white flowers and ribbon" loading="lazy">
+        <div class="strip-body">
+          <h3>Slow Dance</h3>
+          <p>Jasmine, neroli, musk. Floral and close to the skin.</p>
+          <button class="add" type="button" aria-pressed="false" data-name="Slow Dance">Add to my samples</button>
+        </div>
+      </article>
+      <article class="strip" data-scent="ride-home" data-notes="sandalwood vanilla pink-pepper">
+        <img src="https://images.unsplash.com/photo-1593487568720-92097fb460fb?w=600&amp;h=800&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="800" alt="A clear glass perfume bottle on a brown wooden table" loading="lazy">
+        <div class="strip-body">
+          <h3>Ride Home</h3>
+          <p>Sandalwood, vanilla, pink pepper. Warm wood that lasts into the morning.</p>
+          <button class="add" type="button" aria-pressed="false" data-name="Ride Home">Add to my samples</button>
+        </div>
+      </article>
+      <article class="strip" data-scent="balcony-rain" data-notes="iris bergamot vetiver">
+        <img src="https://images.unsplash.com/photo-1543422655-ac1c6ca993ed?w=600&amp;h=800&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="800" alt="A glass perfume bottle in soft grey light" loading="lazy">
+        <div class="strip-body">
+          <h3>Rain on the Balcony</h3>
+          <p>Iris, bergamot, vetiver. Cool and green, for a monsoon evening in.</p>
+          <button class="add" type="button" aria-pressed="false" data-name="Rain on the Balcony">Add to my samples</button>
+        </div>
+      </article>
+      <article class="strip" data-scent="next-morning" data-notes="musk rose sandalwood">
+        <img src="https://images.unsplash.com/photo-1718466044521-d38654f3ba0a?w=600&amp;h=800&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="800" alt="A group of perfume bottles standing together on a table" loading="lazy">
+        <div class="strip-body">
+          <h3>Next Morning</h3>
+          <p>Musk, rose, sandalwood. The soft part that stays on a scarf.</p>
+          <button class="add" type="button" aria-pressed="false" data-name="Next Morning">Add to my samples</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="studio" class="studio" aria-labelledby="h-studio">
+    <div class="wrap studio-grid">
+      <div class="studio-copy">
+        <h2 id="h-studio">A blending bar for trying, not buying</h2>
+        <p class="lead">The concept studio is a small counter where you smell notes on paper first, then on skin, and decide slowly.</p>
+        <ol class="services">
+          <li>
+            <h3>Paper-strip tasting</h3>
+            <p>Smell up to five notes on testing strips, then on your wrist, and come back in an hour to see how each one changed.</p>
+          </li>
+          <li>
+            <h3>Blend a bottle with a perfumer</h3>
+            <p>Pick a top, a heart and a base together. You leave with a small sample and a card with your formula on it.</p>
+          </li>
+          <li>
+            <h3>Evening gift decants</h3>
+            <p>Three small decants in a box, for someone who should remember a particular night.</p>
+          </li>
+        </ol>
+        <p class="sample-note" data-sample>Services shown are concept examples. Photos are stock images of perfume work, not <span translate="no">AFTERNOTE</span> staff or premises.</p>
+      </div>
+      <div class="studio-depth" aria-hidden="false">
+        <figure class="dp dp1"><img src="https://images.unsplash.com/photo-1627907592593-d4c2884e35f8?w=700&amp;h=900&amp;q=70&amp;auto=format&amp;fit=crop" width="700" height="900" alt="A perfumer holding a fresh yellow and white flower used as a raw material" loading="lazy"></figure>
+        <figure class="dp dp2"><img src="https://images.unsplash.com/photo-1627907629872-e7a331bc4f98?w=700&amp;h=700&amp;q=70&amp;auto=format&amp;fit=crop" width="700" height="700" alt="A drop of labdanum absolute on a dark testing stick" loading="lazy"></figure>
+        <figure class="dp dp3"><img src="https://images.unsplash.com/photo-1602928298849-325cec8771c0?w=600&amp;h=750&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="750" alt="A clear lab bottle of golden fragrance oil" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="find" class="find" aria-labelledby="h-find">
+    <div class="wrap">
+      <h2 id="h-find">Find your scent: like or skip ten notes</h2>
+      <p class="lead">Swipe a card right if you like the note, left if you don't, or use the buttons. Your likes sort themselves into a pyramid and point to the sample scents closest to you.</p>
+    </div>
+
+    <div class="quiz wrap" data-quiz>
+      <div class="deck-area">
+        <div class="deck" tabindex="0" role="group" aria-label="Note cards. Use the left arrow to skip and the right arrow to like." data-deck>
+          <article class="note-card" data-note="bergamot" data-tier="top" style="--nc:#FFD84D"><p class="nc-tier">Top note</p><h3>Bergamot</h3><p>Sharp citrus peel with a bitter edge. The first spray.</p></article>
+          <article class="note-card" data-note="pink-pepper" data-tier="top" style="--nc:#FF9BB8"><p class="nc-tier">Top note</p><h3>Pink pepper</h3><p>Dry, sparkling spice that fades quickly.</p></article>
+          <article class="note-card" data-note="neroli" data-tier="top" style="--nc:#FFF1C9"><p class="nc-tier">Top note</p><h3>Neroli</h3><p>Orange blossom, green and a little honeyed.</p></article>
+          <article class="note-card" data-note="jasmine" data-tier="heart" style="--nc:#FFFFFF"><p class="nc-tier">Heart note</p><h3>Jasmine</h3><p>Rich white flowers, warm after dark.</p></article>
+          <article class="note-card" data-note="rose" data-tier="heart" style="--nc:#FF6F91"><p class="nc-tier">Heart note</p><h3>Rose</h3><p>Petals with a soft, jammy depth.</p></article>
+          <article class="note-card" data-note="iris" data-tier="heart" style="--nc:#C9B8FF"><p class="nc-tier">Heart note</p><h3>Iris</h3><p>Powdery and cool, like clean face powder.</p></article>
+          <article class="note-card" data-note="sandalwood" data-tier="base" style="--nc:#E6A36B"><p class="nc-tier">Base note</p><h3>Sandalwood</h3><p>Creamy, smooth wood that lasts for hours.</p></article>
+          <article class="note-card" data-note="vanilla" data-tier="base" style="--nc:#F7D9A8"><p class="nc-tier">Base note</p><h3>Vanilla</h3><p>Warm and sweet, without the bakery.</p></article>
+          <article class="note-card" data-note="vetiver" data-tier="base" style="--nc:#9DBF7A"><p class="nc-tier">Base note</p><h3>Vetiver</h3><p>Smoky grass roots, earthy and dry.</p></article>
+          <article class="note-card" data-note="musk" data-tier="base" style="--nc:#F4E4EC"><p class="nc-tier">Base note</p><h3>Musk</h3><p>Clean skin, the scent that stays on fabric.</p></article>
+        </div>
+        <div class="deck-controls">
+          <button class="round skip" type="button" data-skip>Skip</button>
+          <p class="deck-count" aria-live="polite" data-count>Card 1 of 10</p>
+          <button class="round like" type="button" data-like>Like</button>
+        </div>
+        <button class="text-btn" type="button" data-undo disabled>Back one card</button>
+      </div>
+
+      <form class="profile" novalidate data-form>
+        <h3 class="profile-title">Your scent profile</h3>
+        <div class="profile-pyr" data-profile aria-live="polite">
+          <p class="pp-row pp-top"><span>Top</span> <em data-tier-out="top">no notes yet</em></p>
+          <p class="pp-row pp-heart"><span>Heart</span> <em data-tier-out="heart">no notes yet</em></p>
+          <p class="pp-row pp-base"><span>Base</span> <em data-tier-out="base">no notes yet</em></p>
+        </div>
+        <p class="match">Closest sample scents: <strong data-match>like a few notes to see</strong></p>
+        <p class="match">Added from the collection: <strong data-added>none yet</strong></p>
+
+        <fieldset class="details">
+          <legend>Where should the sample suggestions go?</legend>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name…" required>
+            <p class="err" id="e-name" hidden>Please add your name.</p>
+          </div>
+          <div class="field">
+            <label for="f-phone">WhatsApp or phone</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX…" required>
+            <p class="err" id="e-phone" hidden>Please add a number we can reach you on.</p>
+          </div>
+          <div class="field chips" role="radiogroup" aria-labelledby="l-count">
+            <p class="chips-label" id="l-count">How many samples</p>
+            <label><input type="radio" name="count" value="3" checked> 3 samples</label>
+            <label><input type="radio" name="count" value="5"> 5 samples</label>
+          </div>
+          <div class="field chips" role="radiogroup" aria-labelledby="l-how">
+            <p class="chips-label" id="l-how">Pick up or delivery</p>
+            <label><input type="radio" name="how" value="Collect in Colombo" checked> Collect in Colombo</label>
+            <label><input type="radio" name="how" value="Deliver in Colombo"> Deliver in Colombo</label>
+          </div>
+          <div class="field">
+            <label for="f-day">Preferred day</label>
+            <input id="f-day" name="day" type="date">
+          </div>
+          <div class="field">
+            <label for="f-note">Anything else</label>
+            <textarea id="f-note" name="note" rows="3" placeholder="An occasion, a scent you already love…"></textarea>
+          </div>
+        </fieldset>
+
+        <div class="send-row">
+          <button class="btn btn-ink" type="submit" data-send="whatsapp">Send on WhatsApp</button>
+          <button class="btn btn-line" type="submit" data-send="email">Send by email</button>
+        </div>
+        <p class="form-note">This is a concept: your request opens in your own WhatsApp or email, addressed to Compass Digital. Nothing is booked, reserved or paid.</p>
+        <div class="sent" data-sent hidden tabindex="-1">
+          <h3>Your sample request is ready</h3>
+          <p data-sent-where>Check the message in the app that just opened, then send it.</p>
+          <pre class="sent-text" data-sent-text></pre>
+        </div>
+        <p class="status" role="status" aria-live="polite" data-status></p>
+        <noscript><p class="form-note">Without JavaScript, write to <a href="mailto:info@compassdigital.space">info@compassdigital.space</a> with the notes you like.</p></noscript>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer id="visit" class="footer" aria-labelledby="h-visit">
+  <div class="wrap foot-grid">
+    <div>
+      <h2 id="h-visit">Ask about samples</h2>
+      <ul class="contacts">
+        <li>WhatsApp <a data-contact="whatsapp" href="https://wa.me/94763651998">+94 76 365 1998</a></li>
+        <li>Email <a data-contact="email" href="mailto:info@compassdigital.space">info@compassdigital.space</a></li>
+        <li>Phone <a data-contact="phone" href="tel:+94763651998">+94 76 365 1998</a></li>
+        <li data-contact="address">Colombo, Sri Lanka</li>
+      </ul>
+    </div>
+    <div class="foot-note">
+      <p><span translate="no">AFTERNOTE</span> is a fictional perfume house, a Compass Digital portfolio concept. Enquiries go to Compass Digital.</p>
+      <p>Photos from Unsplash by Ulysse Pointcheval, Kathryn Aleksa, Daniel Cosmo, Sandalwood Australia, Laura Chouette, Fulvio Ciccolo, Camille Paralisan, deanna alys, Siora Photography and Lera Ginzburg. Full list in the repository's CREDITS.md.</p>
+      <p>Built by <a href="https://compassdigital.space">Compass Digital</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.custom.min.js"}}</script>
+<script type="module" src="script.js?v=1"></script>
+</body>
+</html>
